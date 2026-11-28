@@ -12,7 +12,7 @@ st.write("Enter the date, time, and weather details below to predict hourly bike
 col1, col2 = st.columns(2)
 
 with col1:
-    yr = st.selectbox("Year", [2011,2012,2013, 2014], index=1)
+    yr = st.selectbox("Year", [2011,2012,2013,2014], index=1)
     mnth = st.slider("Month", 1, 12, 6)
     hr = st.slider("Hour of Day (0-23)", 0, 23, 8)
     weekday = st.selectbox(
